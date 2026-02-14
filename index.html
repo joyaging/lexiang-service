@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智享乐龄</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, sans-serif; background: #f5f5f5; display: flex; justify-content: center; min-height: 100vh; }
+        .container { width: 100%; max-width: 750px; background: #fff; min-height: 100vh; padding-bottom: 80px; }
+        .banner { width: 100%; height: 300px; background: linear-gradient(135deg, #4A90E2, #D8A757); display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .banner h1 { font-size: 36px; color: #fff; margin-bottom: 10px; }
+        .banner p { font-size: 18px; color: rgba(255,255,255,0.9); }
+        .grid { padding: 25px 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+        .grid-item { display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+        .grid-icon { width: 60px; height: 60px; border-radius: 15px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; font-size: 28px; }
+        .grid-icon.orange { background: linear-gradient(135deg, #F5A623, #D8A757); }
+        .grid-icon.green { background: linear-gradient(135deg, #7ED321, #27AE60); }
+        .grid-icon.blue { background: linear-gradient(135deg, #4A90E2, #357ABD); }
+        .grid-icon.red { background: linear-gradient(135deg, #E74C3C, #C0392B); }
+        .grid-item span { font-size: 14px; color: #333; }
+        .service-bar { padding: 18px 15px; background: #f8f8f8; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; }
+        .service-item span { font-size: 12px; color: #666; }
+        .section { padding: 20px 15px; }
+        .section-title { font-size: 18px; color: #333; margin-bottom: 15px; padding-left: 12px; border-left: 4px solid #4A90E2; }
+        .card { width: 100%; height: 150px; border-radius: 15px; margin-bottom: 15px; position: relative; overflow: hidden; }
+        .card.green { background: linear-gradient(135deg, #7ED321, #27AE60); }
+        .card.orange { background: linear-gradient(135deg, #F5A623, #D8A757); }
+        .card.blue { background: linear-gradient(135deg, #4A90E2, #357ABD); }
+        .card-content { position: absolute; bottom: 0; left: 0; right: 0; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; justify-content: space-between; align-items: flex-end; }
+        .card-content h3 { color: #fff; font-size: 18px; margin-bottom: 5px; }
+        .card-content p { color: #F5A623; font-size: 14px; }
+        .btn { border: none; padding: 10px 20px; border-radius: 25px; font-size: 14px; cursor: pointer; color: #fff; }
+        .btn.green { background: #7ED321; }
+        .btn.orange { background: #F5A623; }
+        .btn.blue { background: #4A90E2; }
+        .footer { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 750px; height: 60px; background: #fff; display: flex; justify-content: center; align-items: center; gap: 40px; box-shadow: 0 -2px 15px rgba(0,0,0,0.1); }
+        .footer-item span { font-size: 14px; color: #333; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="banner">
+            <h1>智享乐龄</h1>
+            <p>科技暖龄 · 智享时光</p>
+        </div>
+        <div class="grid">
+            <div class="grid-item"><div class="grid-icon orange">🏠</div><span>品质生活</span></div>
+            <div class="grid-item"><div class="grid-icon green">💚</div><span>健康守护</span></div>
+            <div class="grid-item"><div class="grid-icon blue">👤</div><span>个人中心</span></div>
+            <div class="grid-item"><div class="grid-icon red">📞</div><span>一键咨询</span></div>
+        </div>
+        <div class="service-bar">
+            <div class="service-item"><span>📜 专业资质</span></div>
+            <div class="service-item"><span>🛡️ 意外险保障</span></div>
+            <div class="service-item"><span>👨‍👩‍👧 子女代下单</span></div>
+            <div class="service-item"><span>🪙 时间币抵扣</span></div>
+        </div>
+        <div class="section">
+            <h2 class="section-title">热门服务推荐</h2>
+            <div class="card green">
+                <div class="card-content">
+                    <div><h3>半天陪诊・省心就医</h3><p>¥199 起</p></div>
+                    <button class="btn green">立即预约</button>
+                </div>
+            </div>
+            <div class="card orange">
+                <div class="card-content">
+                    <div><h3>手机挂号课</h3><p>¥30 / 节</p></div>
+                    <button class="btn orange">报名课程</button>
+                </div>
+            </div>
+            <div class="card blue">
+                <div class="card-content">
+                    <div><h3>巴马康养之旅</h3><p>查看详情</p></div>
+                    <button class="btn blue">查看详情</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-item"><span>📞 400-XXX-XXXX</span></div>
+        <div class="footer-item"><span>🕐 9:00-18:00</span></div>
+    </div>
+</body>
+</html>
